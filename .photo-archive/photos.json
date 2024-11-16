@@ -1,1 +1,224 @@
-[]
+[
+ {
+  "path": "Lectures/images/B916-B.jpg",
+  "bytes": 21801109,
+  "sha256": "a151c504859dcd963efa3c733c355a5a825ff7329e276913cf815d06b638338c",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/a1/a151c504859dcd963efa3c733c355a5a825ff7329e276913cf815d06b638338c.jpg"
+ },
+ {
+  "path": "Lectures/images/Earth.jpg",
+  "bytes": 593338,
+  "sha256": "b79e0577e7565a2c7e9f7165284ccb53ece2872ddc429c687b6d3ae1aaa85780",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/b7/b79e0577e7565a2c7e9f7165284ccb53ece2872ddc429c687b6d3ae1aaa85780.jpg"
+ },
+ {
+  "path": "Lectures/images/Gephyrocapsa_oceanica.jpg",
+  "bytes": 1828354,
+  "sha256": "959e887374d346a4fa470a16619626b7138d597cbc2d094d405e9ae27f8b8a5d",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/95/959e887374d346a4fa470a16619626b7138d597cbc2d094d405e9ae27f8b8a5d.jpg"
+ },
+ {
+  "path": "Lectures/images/IceWorld.jpg",
+  "bytes": 221094,
+  "sha256": "1b98a0b57a6f1853f797c669beeb7170570cb23369e30f7ceaa61a81a3fe9d92",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/1b/1b98a0b57a6f1853f797c669beeb7170570cb23369e30f7ceaa61a81a3fe9d92.jpg"
+ },
+ {
+  "path": "Lectures/images/PMAG2.png",
+  "bytes": 936471,
+  "sha256": "a93c78daefed23742597d4c7ac0dbbd8ce8d943ca6e182022f210a2c88a0b0ae",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/a9/a93c78daefed23742597d4c7ac0dbbd8ce8d943ca6e182022f210a2c88a0b0ae.png"
+ },
+ {
+  "path": "Lectures/images/andromeda.jpg",
+  "bytes": 262244,
+  "sha256": "be486d0f57d26dafada76cfdf4919c6be4f834bc88dc3eb5824e2e7aa6947180",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/be/be486d0f57d26dafada76cfdf4919c6be4f834bc88dc3eb5824e2e7aa6947180.jpg"
+ },
+ {
+  "path": "Lectures/images/bah1.jpg",
+  "bytes": 1008734,
+  "sha256": "f24c7bc4a037ca0f695b30a29ae3c96f92ed5430d00a51cf1c9629aa12e9ede6",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/f2/f24c7bc4a037ca0f695b30a29ae3c96f92ed5430d00a51cf1c9629aa12e9ede6.jpg"
+ },
+ {
+  "path": "Lectures/images/bah2.jpg",
+  "bytes": 1118628,
+  "sha256": "e86a34ff6ede7dfa9e97781cea6f0cc266c7bfb930e605f0b90294c186ef2c9e",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/e8/e86a34ff6ede7dfa9e97781cea6f0cc266c7bfb930e605f0b90294c186ef2c9e.jpg"
+ },
+ {
+  "path": "Lectures/images/bah3.jpg",
+  "bytes": 989223,
+  "sha256": "ed55b4bce3841d5ad42df45e6522b4e60f12e2a9ae43880b8441a8be6f0ac7d2",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/ed/ed55b4bce3841d5ad42df45e6522b4e60f12e2a9ae43880b8441a8be6f0ac7d2.jpg"
+ },
+ {
+  "path": "Lectures/images/bah4.jpg",
+  "bytes": 806036,
+  "sha256": "4fbb9e86a73f7e6dde674c11d1652cee307fa50308ccf57b62ae0a3a53c8cc19",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/4f/4fbb9e86a73f7e6dde674c11d1652cee307fa50308ccf57b62ae0a3a53c8cc19.jpg"
+ },
+ {
+  "path": "Lectures/images/bah5.jpg",
+  "bytes": 1093387,
+  "sha256": "fe5f6e1d72658c695e14e5b372c26a170b1a894764a4308dab596162c9b168dd",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/fe/fe5f6e1d72658c695e14e5b372c26a170b1a894764a4308dab596162c9b168dd.jpg"
+ },
+ {
+  "path": "Lectures/images/bahamas_work.jpg",
+  "bytes": 735759,
+  "sha256": "980ddcfff2b50e3a8a191f049208e52736ba4902cbd9606ac5ed673bc6a08f29",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/98/980ddcfff2b50e3a8a191f049208e52736ba4902cbd9606ac5ed673bc6a08f29.jpg"
+ },
+ {
+  "path": "Lectures/images/barbados_satellite.png",
+  "bytes": 13016189,
+  "sha256": "907b01348550a33137dd8a4535a258f6096e65f2d642334c76fefe1ea46098ce",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/90/907b01348550a33137dd8a4535a258f6096e65f2d642334c76fefe1ea46098ce.png"
+ },
+ {
+  "path": "Lectures/images/benthic.png",
+  "bytes": 598517,
+  "sha256": "6bae0db224e921b44a09e7f8d39ca38ca39d14870d53b563dc673f470f8fc40a",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/6b/6bae0db224e921b44a09e7f8d39ca38ca39d14870d53b563dc673f470f8fc40a.png"
+ },
+ {
+  "path": "Lectures/images/blake2.jpg",
+  "bytes": 111305,
+  "sha256": "a502b97c8f2f9f367a93dcad733a3a0bc52d6fd0321c57d778e6b70710451aff",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/a5/a502b97c8f2f9f367a93dcad733a3a0bc52d6fd0321c57d778e6b70710451aff.jpg"
+ },
+ {
+  "path": "Lectures/images/bubbles_ice.jpg",
+  "bytes": 262455,
+  "sha256": "ba692c4137887fa26f9b615e19dde3ef9d0344c65cde7a35ba1fd489640b58e8",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/ba/ba692c4137887fa26f9b615e19dde3ef9d0344c65cde7a35ba1fd489640b58e8.jpg"
+ },
+ {
+  "path": "Lectures/images/cai.jpg",
+  "bytes": 40507,
+  "sha256": "be1540918929d68a43c28a6701bba1492562a972089357504189df2891b733e8",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/be/be1540918929d68a43c28a6701bba1492562a972089357504189df2891b733e8.jpg"
+ },
+ {
+  "path": "Lectures/images/caps.png",
+  "bytes": 1493068,
+  "sha256": "61c34d82cc9463816f296ebcff33a9f63b762273baf7bdbc124bb8d259e55c6d",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/61/61c34d82cc9463816f296ebcff33a9f63b762273baf7bdbc124bb8d259e55c6d.png"
+ },
+ {
+  "path": "Lectures/images/cervicornis-staghorn.jpg",
+  "bytes": 400392,
+  "sha256": "38feca9a4d37b5e73cfa85ca958564e7a0ad116ec1ecddde2e83e1a924ff3d60",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/38/38feca9a4d37b5e73cfa85ca958564e7a0ad116ec1ecddde2e83e1a924ff3d60.jpg"
+ },
+ {
+  "path": "Lectures/images/earth.png",
+  "bytes": 3245792,
+  "sha256": "aea1f923b846f7752c40775d7fa1990c8a82b41bca139a1c91573f35bc9a56a8",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/ae/aea1f923b846f7752c40775d7fa1990c8a82b41bca139a1c91573f35bc9a56a8.png"
+ },
+ {
+  "path": "Lectures/images/foraminifera.png",
+  "bytes": 1464605,
+  "sha256": "d398cd5af1255aca33158c1b7b49f0657c1b7756bf606e0beae5a003b58c71d4",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/d3/d398cd5af1255aca33158c1b7b49f0657c1b7756bf606e0beae5a003b58c71d4.png"
+ },
+ {
+  "path": "Lectures/images/foraminiferasamples.jpg",
+  "bytes": 189309,
+  "sha256": "8a7c85cd3f612c1957277a0aa01fa3341211d19dd9d6b1c420007faa24c1013b",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/8a/8a7c85cd3f612c1957277a0aa01fa3341211d19dd9d6b1c420007faa24c1013b.jpg"
+ },
+ {
+  "path": "Lectures/images/halley.jpg",
+  "bytes": 337584,
+  "sha256": "79196bc4df09b49cf742c6fec8f3f41235610a5bfd93ef43924a70990bb5bb18",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/79/79196bc4df09b49cf742c6fec8f3f41235610a5bfd93ef43924a70990bb5bb18.jpg"
+ },
+ {
+  "path": "Lectures/images/hand_notes/isotopes5.jpg",
+  "bytes": 2263841,
+  "sha256": "b703c7a10f24c02e5b8abef96ae071969bbd6fe56f8122717f59bf74fa662211",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/b7/b703c7a10f24c02e5b8abef96ae071969bbd6fe56f8122717f59bf74fa662211.jpg"
+ },
+ {
+  "path": "Lectures/images/hand_notes/isotopes6.jpg",
+  "bytes": 2337042,
+  "sha256": "d6843854f67eb53e0bbab3418feaf69cc5bf12fb56a23cf4380d3c50f5a5590e",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/d6/d6843854f67eb53e0bbab3418feaf69cc5bf12fb56a23cf4380d3c50f5a5590e.jpg"
+ },
+ {
+  "path": "Lectures/images/honaker_snow.jpg",
+  "bytes": 527301,
+  "sha256": "2d06fa85490ed4139c11b7542ef70864f2611502888412cc8bdd29343bf6bbed",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/2d/2d06fa85490ed4139c11b7542ef70864f2611502888412cc8bdd29343bf6bbed.jpg"
+ },
+ {
+  "path": "Lectures/images/ice_core_layers.jpg",
+  "bytes": 92832,
+  "sha256": "aac7a65accbd434baa49badf99c995c28e50011c8899e8bf306666dd86ff520e",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/aa/aac7a65accbd434baa49badf99c995c28e50011c8899e8bf306666dd86ff520e.jpg"
+ },
+ {
+  "path": "Lectures/images/ird.png",
+  "bytes": 1274369,
+  "sha256": "30e1142757157f73cfe088630e281ad283964162890e34a6f0c64c7dbd1a3d12",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/30/30e1142757157f73cfe088630e281ad283964162890e34a6f0c64c7dbd1a3d12.png"
+ },
+ {
+  "path": "Lectures/images/layered.jpg",
+  "bytes": 96824,
+  "sha256": "aaa95ccf565b13e7736b1aee5496015d46cedca73716fe6514f6b11c38d21f64",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/aa/aaa95ccf565b13e7736b1aee5496015d46cedca73716fe6514f6b11c38d21f64.jpg"
+ },
+ {
+  "path": "Lectures/images/nebula1.jpg",
+  "bytes": 1184568,
+  "sha256": "3e25e6c0eedf657a182f70c6983a65975ec061bf899f544a085fcaa81d8cb68f",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/3e/3e25e6c0eedf657a182f70c6983a65975ec061bf899f544a085fcaa81d8cb68f.jpg"
+ },
+ {
+  "path": "Lectures/images/ocean_surface.jpg",
+  "bytes": 4651782,
+  "sha256": "137808c2d9506de16d1774f7c040cd50ca7b134f273fc954ec38742f39fb2252",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/13/137808c2d9506de16d1774f7c040cd50ca7b134f273fc954ec38742f39fb2252.jpg"
+ },
+ {
+  "path": "Lectures/images/ooids.jpg",
+  "bytes": 629067,
+  "sha256": "fb7997f3a83b358dbd350a76912f240b6552d00794cf85d1cdc97acef0e15314",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/fb/fb7997f3a83b358dbd350a76912f240b6552d00794cf85d1cdc97acef0e15314.jpg"
+ },
+ {
+  "path": "Lectures/images/palmata-elkhorn.jpg",
+  "bytes": 84714,
+  "sha256": "2f496f8a0a61e62ad866c6a126d65e56bbd3c52e28610fb61bede3010efedeb6",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/2f/2f496f8a0a61e62ad866c6a126d65e56bbd3c52e28610fb61bede3010efedeb6.jpg"
+ },
+ {
+  "path": "Lectures/images/phyto_bloom.jpg",
+  "bytes": 354140,
+  "sha256": "a049f6dd72cc45d4be6550c5613b9a078be831644c473d57b7ca3488978edd7f",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/a0/a049f6dd72cc45d4be6550c5613b9a078be831644c473d57b7ca3488978edd7f.jpg"
+ },
+ {
+  "path": "Lectures/images/pillow_basalt.jpg",
+  "bytes": 451034,
+  "sha256": "ddadfd2bc6ee2cd894c9af43c9c68cdd4af3ef28f19cefdafc1ce658753330c2",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/dd/ddadfd2bc6ee2cd894c9af43c9c68cdd4af3ef28f19cefdafc1ce658753330c2.jpg"
+ },
+ {
+  "path": "Lectures/images/pteropod.jpeg",
+  "bytes": 152601,
+  "sha256": "f2bc50b5fbe8a014bdae39a302004f503591ffdeb48fcf5d047dc4ada778f93f",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/f2/f2bc50b5fbe8a014bdae39a302004f503591ffdeb48fcf5d047dc4ada778f93f.jpg"
+ },
+ {
+  "path": "Lectures/images/xenolith.jpg",
+  "bytes": 3346229,
+  "sha256": "62723353aa0ed5f7f286d0c89168f9454aabf2671292b0606d97974c3c7c9bb6",
+  "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/62/62723353aa0ed5f7f286d0c89168f9454aabf2671292b0606d97974c3c7c9bb6.jpg"
+ }
+]
